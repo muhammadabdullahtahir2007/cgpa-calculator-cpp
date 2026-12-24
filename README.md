@@ -20,3 +20,6 @@ A console-based SGPA and CGPA calculator written in C++ using core first-semeste
 1. Download `cgpa_calculator.cpp` or clone this repository.
 2. Open it in VS Code or Dev-C++.
 3. Compile and run the program.
+
+## Live Demo
+[Live Demo (Run on OnlineGDB)](https://onlinegdb.com/iX_VVZnGx)
