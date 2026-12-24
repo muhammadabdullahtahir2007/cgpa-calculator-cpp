@@ -3,7 +3,6 @@
 ## Overview
 **University SGPA & CGPA Calculator** is a console-based C++ application built using core first-semester programming concepts. It helps university students calculate their single-semester SGPA from letter grades and credit hours, as well as their overall CGPA across multiple semesters.
 
-
 ## Download & Run (Windows)
 Download the ready-to-run executable directly from this repository:  
 **[cgpa_calculator.exe](https://github.com/muhammadabdullahtahir2007/cgpa-calculator-cpp/raw/main/cgpa_calculator.exe)**
@@ -39,3 +38,6 @@ Download the ready-to-run executable directly from this repository:
 
 <img width="355" height="455" alt="image" src="https://github.com/user-attachments/assets/29f8d1e4-ed86-4b1f-8257-eb6afa273ead" />
 <img width="360" height="319" alt="image" src="https://github.com/user-attachments/assets/35d9e69c-69e3-4e7e-9c79-467119cc9921" />
+
+## Author
+- **Muhammad Abdullah Tahir** – BS Artificial Intelligence, Mohammad Ali Jinnah University (MAJU)
