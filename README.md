@@ -1,31 +1,41 @@
 # University SGPA & CGPA Calculator (C++)
 
-## Description
-A console-based SGPA and CGPA calculator written in C++ using core first-semester programming concepts. It helps university students calculate their single-semester SGPA from letter grades and credit hours, as well as their overall CGPA across multiple semesters.
+## Overview
+**University SGPA & CGPA Calculator** is a console-based C++ application built using core first-semester programming concepts. It helps university students calculate their single-semester SGPA from letter grades and credit hours, as well as their overall CGPA across multiple semesters.
 
-## Features
-- Calculates **Single Semester SGPA** using a 4.0 grading scale (A to F)
-- Calculates **Overall CGPA** across multiple semesters using weighted credit hours
-- Stores course names, credit hours, and grades using **arrays**
-- Built-in **input validation** to prevent invalid grades
-- Displays a clean **semester summary** after calculation
-- Menu-driven interface using loops
 
-## Technologies Used
+## Download & Run (Windows)
+Download the ready-to-run executable directly from this repository:  
+**[cgpa_calculator.exe](https://github.com/muhammadabdullahtahir2007/cgpa-calculator-cpp/raw/main/cgpa_calculator.exe)**
+
+> **Note:** If Windows Defender SmartScreen shows a warning ("Windows protected your PC"), click **More info** and then click **Run anyway** to launch the program.
+
+## Key Features
+- **Single Semester SGPA:** Calculates SGPA using a 4.0 grading scale (A to F).
+- **Overall CGPA:** Calculates cumulative GPA across multiple semesters using weighted credit hours.
+- **Course Storage:** Stores course names, credit hours, and grades using arrays.
+- **Input Validation:** Built-in checks to prevent invalid grades and entries.
+- **Semester Summary:** Displays a clean summary after calculation with a menu-driven interface.
+
+## Technologies & Concepts Used
 - **Language:** C++
-- **Concepts Used:** Loops (`for`, `do-while`), Arrays, Strings, Functions, Conditional Statements (`if-else`)
-- **Tools:** VS Code, GitHub
+- **Concepts:** Arrays, Strings, Functions, Loops (`for`, `do-while`), Conditional Statements (`if-else`)
+- **Tools:** VS Code / Dev-C++, GitHub
 
-## How to Run
-1. Download `cgpa_calculator.cpp` or clone this repository.
-2. Open it in VS Code or Dev-C++.
-3. Compile and run the program.
+## How to Run Locally
+1. Clone this repository:
+   `git clone https://github.com/muhammadabdullahtahir2007/cgpa-calculator-cpp.git`
 
-## Live Demo
-[Live Demo (Run on OnlineGDB)](https://onlinegdb.com/iX_VVZnGx)
+2. Navigate to the project folder:
+   `cd cgpa-calculator-cpp`
 
-## Sample Output
+3. Compile the program:
+   `g++ cgpa_calculator.cpp -o cgpa_calculator`
+
+4. Run the executable:
+   `./cgpa_calculator`
+
+## Output Screenshots
+
 <img width="355" height="455" alt="image" src="https://github.com/user-attachments/assets/29f8d1e4-ed86-4b1f-8257-eb6afa273ead" />
 <img width="360" height="319" alt="image" src="https://github.com/user-attachments/assets/35d9e69c-69e3-4e7e-9c79-467119cc9921" />
-
-
