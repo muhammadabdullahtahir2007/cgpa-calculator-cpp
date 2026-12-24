@@ -36,8 +36,10 @@ Download the ready-to-run executable directly from this repository:
 
 ## Output Screenshots
 
-<img width="355" height="455" alt="image" src="https://github.com/user-attachments/assets/29f8d1e4-ed86-4b1f-8257-eb6afa273ead" />
-<img width="360" height="319" alt="image" src="https://github.com/user-attachments/assets/35d9e69c-69e3-4e7e-9c79-467119cc9921" />
+### 1. Menu & Entering Courses
+<img width="355" height="455" alt="Menu and Entering Courses" src="https://github.com/user-attachments/assets/29f8d1e4-ed86-4b1f-8257-eb6afa273ead" />
 
-## Author
-- **Muhammad Abdullah Tahir** – BS Artificial Intelligence, Mohammad Ali Jinnah University (MAJU)
+### 2. Semester Summary & SGPA Result
+<img width="360" height="319" alt="Semester Summary and SGPA Result" src="https://github.com/user-attachments/assets/35d9e69c-69e3-4e7e-9c79-467119cc9921" />
+
+
