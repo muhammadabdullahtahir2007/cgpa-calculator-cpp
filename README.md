@@ -23,3 +23,9 @@ A console-based SGPA and CGPA calculator written in C++ using core first-semeste
 
 ## Live Demo
 [Live Demo (Run on OnlineGDB)](https://onlinegdb.com/iX_VVZnGx)
+
+## Sample Output
+<img width="355" height="455" alt="image" src="https://github.com/user-attachments/assets/29f8d1e4-ed86-4b1f-8257-eb6afa273ead" />
+<img width="360" height="319" alt="image" src="https://github.com/user-attachments/assets/35d9e69c-69e3-4e7e-9c79-467119cc9921" />
+
+
